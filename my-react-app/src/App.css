@@ -1,0 +1,62 @@
+/* body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background-color: aliceblue;
+}
+head{
+  background: #242424;
+  color:white;
+
+}
+nav{
+  background: blueviolet;
+  justify-content: space-between;
+  align-items: center;
+
+}
+nav h2{
+  color:aquamarine;
+}
+nav span{
+  color:blueviolet;
+}
+.hero{
+  background: linear-gradient(#121212,#343434),url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1_SSeeuMbnXj_BSajVo34SUYpc6LkUHqfwi454lk8Eg&s=10");
+} */
+
+
+
+body {
+  margin: 0;
+  font-family: Arial;
+  background-color: lightblue;
+}
+
+.container {
+  background-color: white;
+  width: 300px;
+  margin: 100px auto;
+  padding: 30px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 0 10px gray;
+}
+
+h2 {
+  color: blueviolet;
+}
+
+input {
+  padding: 10px;
+  width: 90%;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+h3 {
+  color: blue;
+}
+
+p {
+  color: black;
+}
